@@ -24,6 +24,7 @@ export const Skills: React.FC = () => {
         { name: 'REST APIs', isCustomSvg: true },
         { name: 'Microservices', icon: <Boxes className="w-7 h-7" /> },
         { name: 'Hibernate', iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/hibernate/hibernate-original.svg' },
+        { name: 'Apache Kafka', iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachekafka/apachekafka-original.svg' },
         { name: 'Maven', iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maven/maven-original.svg' }
       ]
     },
@@ -36,6 +37,7 @@ export const Skills: React.FC = () => {
         { name: 'Linux', iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg' },
         { name: 'AWS', iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg' },
         { name: 'Terraform', iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg' },
+        { name: 'NGINX', iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg' },
         { name: 'Jenkins', iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg' },
         { name: 'Prometheus', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/3/38/Prometheus_software_logo.svg' },
         { name: 'Grafana', iconUrl: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg' }
@@ -163,7 +165,7 @@ export const Skills: React.FC = () => {
                         <img 
                           src={skill.iconUrl} 
                           alt={skill.name}
-                          className={`w-7 h-7 object-contain transition-transform duration-300 group-hover:scale-110 ${skill.name.toLowerCase() === 'github' || skill.name.toLowerCase() === 'aws' ? 'dark:invert' : ''}`}
+                          className={`w-7 h-7 object-contain transition-transform duration-300 group-hover:scale-110 ${skill.name === 'Apache Kafka' || skill.name.toLowerCase() === 'github' || skill.name.toLowerCase() === 'aws' ? 'dark:invert' : ''}`}
                           loading="lazy"
                         />
                       )}

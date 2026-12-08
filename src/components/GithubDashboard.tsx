@@ -13,8 +13,8 @@ export const GithubDashboard: React.FC<GithubDashboardProps> = ({ darkMode }) =>
   const chartUrl = `https://ghchart.rshah.org/${chartColor}/shivang14d04`;
 
   const stats = [
-    { label: 'Total Repositories', value: '43', icon: BookOpen, color: 'text-indigo-500' },
-    { label: 'Starred Repos', value: '23', icon: Star, color: 'text-amber-500' },
+    { label: 'Total Repositories', value: '54', icon: BookOpen, color: 'text-indigo-500' },
+    { label: 'Starred Repos', value: '24', icon: Star, color: 'text-amber-500' },
     { label: 'Followers', value: '3', icon: Users, color: 'text-emerald-500' },
     { label: 'Followings', value: '4', icon: Users, color: 'text-rose-500' }
   ];

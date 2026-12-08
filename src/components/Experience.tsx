@@ -73,6 +73,17 @@ export const Experience: React.FC = () => {
                       ))}
                     </ul>
 
+                    {exp.links && (
+                      <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm">
+                        {exp.links.map(link => (
+                          <a key={link.url} href={link.url} target="_blank" rel="noreferrer"
+                            className="text-indigo-700 dark:text-indigo-300 underline underline-offset-4">
+                            {link.label}
+                          </a>
+                        ))}
+                      </div>
+                    )}
+
                     {/* Tags */}
                     <div className="flex flex-wrap gap-2 mt-6 pt-4 border-t border-slate-200/50 dark:border-dark-border/40">
                       {exp.tags.map((tag, tIdx) => (

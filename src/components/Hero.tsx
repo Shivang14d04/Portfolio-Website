@@ -65,7 +65,7 @@ export const Hero: React.FC = () => {
             {/* Tagline Badge */}
             <div className="inline-flex items-center space-x-2 px-3 py-1.5 rounded-full bg-[#6366F1]/10 dark:bg-[#7C3AED]/15 border border-[#6366F1]/20 dark:border-[#7C3AED]/20 text-[#6366F1] dark:text-[#a78bfa] text-sm font-mono">
               <Terminal className="w-4 h-4 animate-pulse" />
-              <span>Available for Summer / Fall Internships</span>
+              <span>Available for internships</span>
             </div>
 
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight">

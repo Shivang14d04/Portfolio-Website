@@ -1,4 +1,13 @@
+import bankingPreview from '../assets/banking-overview.png';
+import aetherInboxPreview from '../assets/aether-inbox-preview.png';
+import shopGridCatalog from '../assets/shopgrid-catalog.png';
+
+import bDriveHome from '../assets/b-drive-home.png';
+import rateLimiterDashboard from '../assets/rate-limiter-dashboard.png';
+import cosmicDashboard from '../assets/cosmicview-dashboard.png';
+
 export interface Project {
+  preview?: { src: string; alt: string };
   title: string;
   description: string;
   techStack: string[];
@@ -22,6 +31,7 @@ export interface Experience {
   duration: string;
   bullets: string[];
   tags: string[];
+  links?: { label: string; url: string }[];
 }
 
 export interface Achievement {
@@ -40,7 +50,7 @@ export const portfolioData = {
     location: "Bhopal, India",
     socials: {
       github: "https://github.com/Shivang14d04",
-      linkedin: "https://www.linkedin.com/in/shivang-kumar-64aa6428b",
+      linkedin: "https://www.linkedin.com/in/shivang-nayak-64aa6428b/",
       leetcode: "https://leetcode.com/u/shivang_1207/",
       codechef: "https://www.codechef.com/users/shivang_1207",
       hashnode: "https://hashnode.com/@shivang12",
@@ -127,66 +137,48 @@ export const portfolioData = {
   ] as SkillCategory[],
   projects: [
     {
-      title: "Distributed Rate Limiter",
-      description: "A distributed, per-user rate-limiting system using Redis as a centralized state store with Lua scripting for atomic token bucket operations. Deployed across multiple Spring Boot instances behind Nginx load balancer with Prometheus & Grafana observability.",
-      techStack: ["Java 21", "Spring Boot", "Redis", "Lua", "Nginx", "Docker", "Docker Compose", "Prometheus", "Grafana", "Micrometer", "Maven"],
-      githubUrl: "https://github.com/Shivang14d04/Distributed-rate-limiter",
-      featured: true
-    },
-    {
-      title: "Banking & Money Transfer System",
-      description: "A backend banking application providing REST APIs for account management, deposits, withdrawals, and atomic money transfers with pessimistic locking, consistent lock ordering, and transactional integrity using Spring Data JPA and PostgreSQL.",
-      techStack: ["Java 21", "Spring Boot", "Spring Data JPA", "Hibernate", "PostgreSQL", "Docker", "Docker Compose", "JUnit 5", "Mockito", "Maven"],
-      githubUrl: "https://github.com/Shivang14d04/Banking-application"
-    },
-    {
-      title: "Messaging System",
-      description: "Decoupled messaging platform managing end-to-end messaging workflows, atomic unread-count, and core mailbox operations.",
-      techStack: ["Java", "Spring Boot", "Apache Cassandra", "Spring Security", "OAuth2", "React", "JWT"],
-      githubUrl: "https://github.com/Shivang14d04/Messaging-System"
-    },
-    {
       title: "ShopGrid E-Commerce",
+      preview: { src: shopGridCatalog, alt: "ShopGrid catalog with category filters and product listings" },
       description: "Layered enterprise e-commerce backend platform featuring cached product catalog queries, JWT transaction security, and Spring AOP performance monitoring.",
       techStack: ["Java", "Spring Boot", "PostgreSQL", "Redis", "Spring Security", "Spring Data JPA", "JWT", "Spring AOP"],
       githubUrl: "https://github.com/Shivang14d04/ShopGrid"
     },
     {
       title: "CosmicView Space Platform",
+      preview: { src: cosmicDashboard, alt: "CosmicView astronomy dashboard showing a NASA photograph of the Great Lakes" },
       description: "Production-ready DevOps showcase deploying a space exploration platform on AWS EKS via automated Jenkins CI/CD and Terraform infrastructure.",
       techStack: ["AWS", "EKS", "Terraform", "Kubernetes", "Jenkins", "Docker", "SonarQube", "Trivy", "S3"],
       githubUrl: "https://github.com/Shivang14d04/Cosmic-View"
     },
     {
-      title: "Microservice Quiz App",
-      description: "Robust, decentralized Quiz Application built using Spring Boot Microservices architecture with Eureka Service Registry, API Gateway, and OpenFeign client communication.",
-      techStack: ["Java", "Spring Boot", "Spring Cloud", "PostgreSQL", "Hibernate", "Maven"],
-      githubUrl: "https://github.com/Shivang14d04/Microservice-QuizApp"
+      title: "Distributed Rate Limiter",
+      preview: { src: rateLimiterDashboard, alt: "Grafana dashboard showing request latency, rate limit rejections, and Redis connections" },
+      description: "A distributed, per-user rate-limiting system using Redis as a centralized state store with Lua scripting for atomic token bucket operations. Deployed across multiple Spring Boot instances behind Nginx load balancer with Prometheus & Grafana observability.",
+      techStack: ["Java 21", "Spring Boot", "Redis", "Lua", "Nginx", "Docker", "Docker Compose", "Prometheus", "Grafana", "Micrometer", "Maven"],
+      githubUrl: "https://github.com/Shivang14d04/Distributed-rate-limiter",
+      featured: true
     },
     {
       title: "B-Drive",
+      preview: { src: bDriveHome, alt: "B-Drive homepage introducing decentralized file storage with a link to the dashboard" },
       description: "Decentralized cloud storage application on Ethereum with IPFS and Scaffold-ETH 2. Upload, view, and manage files securely on-chain.",
       techStack: ["TypeScript", "Solidity", "Ethereum", "IPFS", "Scaffold-ETH 2"],
       githubUrl: "https://github.com/Shivang14d04/B-Drive",
       liveUrl: "https://b-drive-nextjs.vercel.app/"
     },
     {
-      title: "DockerStack",
-      description: "Containerized Java application environment orchestrating 5 services: Nginx, Tomcat, MySQL, Memcached, and RabbitMQ via multi-stage Dockerfiles and Docker Compose.",
-      techStack: ["Docker", "Java", "Tomcat", "MySQL", "Nginx", "RabbitMQ", "Memcached"],
-      githubUrl: "https://github.com/Shivang14d04/dockerized-web-app"
+      title: "Banking & Money Transfer System",
+      preview: { src: bankingPreview, alt: "Finance dashboard showing income and expenses, wallet balances, and recent payments" },
+      description: "A backend banking application providing REST APIs for account management, deposits, withdrawals, and atomic money transfers with pessimistic locking, consistent lock ordering, and transactional integrity using Spring Data JPA and PostgreSQL.",
+      techStack: ["Java 21", "Spring Boot", "Spring Data JPA", "Hibernate", "PostgreSQL", "Docker", "Docker Compose", "JUnit 5", "Mockito", "Maven"],
+      githubUrl: "https://github.com/Shivang14d04/Banking-application"
     },
     {
-      title: "Conf-Book",
-      description: "A high-performance conference room booking system written in Go, implementing concurrency patterns for scheduling validations.",
-      techStack: ["Go", "Concurrency", "REST API", "SQL"],
-      githubUrl: "https://github.com/Shivang14d04/Conf-Book"
-    },
-    {
-      title: "HackDevs Teammate Finder",
-      description: "Collaboration platform that helps hackathon participants discover teammates based on matching technical skills and interests.",
-      techStack: ["JavaScript", "NodeJS", "Express", "MongoDB", "CSS"],
-      githubUrl: "https://github.com/Shivang14d04/HackDevs"
+      title: "Messaging System",
+      preview: { src: aetherInboxPreview, alt: "Aether Inbox design mockup with folder navigation and two messages" },
+      description: "Decoupled messaging platform managing end-to-end messaging workflows, atomic unread-count, and core mailbox operations.",
+      techStack: ["Java", "Spring Boot", "Apache Cassandra", "Spring Security", "OAuth2", "React", "JWT"],
+      githubUrl: "https://github.com/Shivang14d04/Messaging-System"
     }
   ] as Project[],
   experience: [
@@ -201,6 +193,23 @@ export const portfolioData = {
         "Enhanced OpenZeppelin Contracts documentation through merged open-source contributions, improving clarity, accuracy, and developer experience for smart contract developers."
       ],
       tags: ["Open Source", "UI Consistency", "Git/GitHub", "Smart Contracts", "Documentation"]
+    },
+    {
+      company: "Apache Dubbo & Apache Wicket",
+      role: "Open Source Contributor",
+      location: "Remote",
+      duration: "Nov–Dec 2026",
+      bullets: [
+        "Proposed replacing Dubbo’s fixed ZooKeeper startup delay with a port check so startup can continue as soon as ZooKeeper is ready.",
+        "Added a Wicket test helper that selects an AJAX behavior by component and class.",
+        "Traced duplicate autocomplete parameters to shared AJAX arrays and proposed copying them for each request."
+      ],
+      tags: ["Java", "ZooKeeper", "AJAX", "Unit testing"],
+      links: [
+        { label: "Dubbo #16667", url: "https://github.com/apache/dubbo/pull/16667" },
+        { label: "Wicket #2048", url: "https://github.com/apache/wicket/pull/2048" },
+        { label: "Wicket #2047", url: "https://github.com/apache/wicket/pull/2047" }
+      ]
     }
   ] as Experience[],
   achievements: [
